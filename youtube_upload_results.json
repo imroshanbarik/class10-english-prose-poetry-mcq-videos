@@ -1,0 +1,118 @@
+{
+  "ch01": {
+    "videoId": "jt6OiXyGsY4",
+    "watchUrl": "https://youtu.be/jt6OiXyGsY4",
+    "title": "All Things Bright and Beautiful",
+    "status": "already_public"
+  },
+  "ch02": {
+    "videoId": "5lMTF25lJTM",
+    "watchUrl": "https://youtu.be/5lMTF25lJTM",
+    "title": "A Letter to God",
+    "status": "already_public"
+  },
+  "ch03": {
+    "videoId": "E-DVCcJMVwY",
+    "watchUrl": "https://youtu.be/E-DVCcJMVwY",
+    "studioUrl": "https://studio.youtube.com/video/E-DVCcJMVwY/edit",
+    "title": "At the High School | 26 MCQs with Answers | Class 10 English Ch 3 | BSE Odisha 2027",
+    "privacyStatus": "public",
+    "thumbnailSet": true,
+    "playlists": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "status": "uploaded"
+  },
+  "ch04": {
+    "videoId": "5OjiYQCUWxc",
+    "watchUrl": "https://youtu.be/5OjiYQCUWxc",
+    "studioUrl": "https://studio.youtube.com/video/5OjiYQCUWxc/edit",
+    "title": "The Solitary Reaper | 27 MCQs with Answers | Class 10 English Ch 4 | BSE Odisha 2027",
+    "privacyStatus": "public",
+    "thumbnailSet": true,
+    "playlists": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "status": "uploaded"
+  },
+  "ch05": {
+    "videoId": "TiiEw27cV7k",
+    "watchUrl": "https://youtu.be/TiiEw27cV7k",
+    "studioUrl": "https://studio.youtube.com/video/TiiEw27cV7k/edit",
+    "title": "Festivals of North-East India | 30 MCQs with Answers | Class 10 English Ch 5 | BSE Odisha",
+    "privacyStatus": "public",
+    "thumbnailSet": true,
+    "playlists": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "status": "uploaded"
+  },
+  "ch06": {
+    "videoId": "2MwEsbPheQQ",
+    "watchUrl": "https://youtu.be/2MwEsbPheQQ",
+    "studioUrl": "https://studio.youtube.com/video/2MwEsbPheQQ/edit",
+    "title": "Air Pollution: A Hidden Menace | 28 MCQs | Class 10 English Ch 6 | BSE Odisha 2027",
+    "privacyStatus": "public",
+    "thumbnailSet": true,
+    "playlists": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "status": "uploaded"
+  },
+  "ch07": {
+    "videoId": "cW-g5u0D_4k",
+    "watchUrl": "https://youtu.be/cW-g5u0D_4k",
+    "studioUrl": "https://studio.youtube.com/video/cW-g5u0D_4k/edit",
+    "title": "Village Song | 25 MCQs with Answers | Class 10 English Ch 7 | BSE Odisha 2027",
+    "privacyStatus": "public",
+    "thumbnailSet": true,
+    "playlists": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "status": "uploaded"
+  },
+  "ch08": {
+    "videoId": "lXtpB6Qqfdg",
+    "watchUrl": "https://youtu.be/lXtpB6Qqfdg",
+    "studioUrl": "https://studio.youtube.com/video/lXtpB6Qqfdg/edit",
+    "title": "The Flower School | 24 MCQs with Answers | Class 10 English Ch 8 | BSE Odisha 2027",
+    "privacyStatus": "public",
+    "thumbnailSet": true,
+    "playlists": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "status": "uploaded"
+  },
+  "ch09": {
+    "videoId": "mNV5BYUWpNQ",
+    "watchUrl": "https://youtu.be/mNV5BYUWpNQ",
+    "studioUrl": "https://studio.youtube.com/video/mNV5BYUWpNQ/edit",
+    "title": "From the Formalin Jar | 25 MCQs with Answers | Class 10 English Ch 9 | BSE Odisha 2027",
+    "privacyStatus": "public",
+    "thumbnailSet": true,
+    "playlists": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "status": "uploaded"
+  },
+  "ch10": {
+    "videoId": "KMqog9Ya2DY",
+    "watchUrl": "https://youtu.be/KMqog9Ya2DY",
+    "studioUrl": "https://studio.youtube.com/video/KMqog9Ya2DY/edit",
+    "title": "School's Goodbye | 25 MCQs with Answers | Class 10 English Ch 10 | BSE Odisha 2027",
+    "privacyStatus": "public",
+    "thumbnailSet": true,
+    "playlists": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "status": "uploaded"
+  }
+}
