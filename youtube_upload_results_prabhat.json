@@ -1,0 +1,59 @@
+{
+  "ch01": {
+    "videoId": "jt6OiXyGsY4",
+    "watchUrl": "https://youtu.be/jt6OiXyGsY4",
+    "voice": "en-IN-PrabhatNeural",
+    "status": "already_public"
+  },
+  "ch02": {
+    "videoId": "5lMTF25lJTM",
+    "watchUrl": "https://youtu.be/5lMTF25lJTM",
+    "voice": "en-IN-PrabhatNeural",
+    "status": "already_public"
+  },
+  "ch03": {
+    "videoId": "mYABYTzJZ1U",
+    "oldVideoId": "E-DVCcJMVwY",
+    "watchUrl": "https://youtu.be/mYABYTzJZ1U",
+    "studioUrl": "https://studio.youtube.com/video/mYABYTzJZ1U/edit",
+    "title": "At the High School | 26 MCQs with Answers | Class 10 English Ch 3 | BSE Odisha 2027",
+    "privacyStatus": "public",
+    "voice": "en-IN-PrabhatNeural",
+    "thumbnailSet": false,
+    "playlists": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "removedOldFrom": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "status": "replaced",
+    "thumbnailPending": true
+  },
+  "ch04": {
+    "videoId": "plsfZYbIuS8",
+    "oldVideoId": "5OjiYQCUWxc",
+    "watchUrl": "https://youtu.be/plsfZYbIuS8",
+    "studioUrl": "https://studio.youtube.com/video/plsfZYbIuS8/edit",
+    "title": "The Solitary Reaper | 27 MCQs with Answers | Class 10 English Ch 4 | BSE Odisha 2027",
+    "privacyStatus": "public",
+    "voice": "en-IN-PrabhatNeural",
+    "thumbnailSet": false,
+    "playlists": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "removedOldFrom": [
+      "Class 10 English",
+      "Class 10 All Subjects"
+    ],
+    "status": "replaced",
+    "thumbnailError": "Thumbnail upload failed (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The use"
+  },
+  "ch05": {
+    "error": "Upload init failed (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n",
+    "status": "failed",
+    "oldVideoId": "TiiEw27cV7k"
+  }
+}

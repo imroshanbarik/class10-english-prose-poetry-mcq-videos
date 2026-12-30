@@ -679,7 +679,7 @@ def stage_video(chapters, ch_nums):
         cmd = [
             "ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", concat_txt, "-i", master_wav,
             "-map", "0:v:0", "-map", "1:a:0", "-vf", "fps=10,format=yuv420p",
-            "-c:v", "libx264", "-preset", "superfast", "-tune", "stillimage", "-crf", "25",
+            "-c:v", "libx264", "-preset", "superfast", "-tune", "stillimage", "-crf", "26",
             "-g", "20", "-keyint_min", "10", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2",
             "-movflags", "+faststart", "-shortest", out_mp4,
         ]
