@@ -19,7 +19,7 @@
     "title": "At the High School | 26 MCQs with Answers | Class 10 English Ch 3 | BSE Odisha 2027",
     "privacyStatus": "public",
     "voice": "en-IN-PrabhatNeural",
-    "thumbnailSet": false,
+    "thumbnailSet": true,
     "playlists": [
       "Class 10 English",
       "Class 10 All Subjects"
@@ -28,8 +28,7 @@
       "Class 10 English",
       "Class 10 All Subjects"
     ],
-    "status": "replaced",
-    "thumbnailPending": true
+    "status": "replaced"
   },
   "ch04": {
     "videoId": "plsfZYbIuS8",
@@ -39,7 +38,7 @@
     "title": "The Solitary Reaper | 27 MCQs with Answers | Class 10 English Ch 4 | BSE Odisha 2027",
     "privacyStatus": "public",
     "voice": "en-IN-PrabhatNeural",
-    "thumbnailSet": false,
+    "thumbnailSet": true,
     "playlists": [
       "Class 10 English",
       "Class 10 All Subjects"
@@ -48,8 +47,7 @@
       "Class 10 English",
       "Class 10 All Subjects"
     ],
-    "status": "replaced",
-    "thumbnailError": "Thumbnail upload failed (429): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\": [\n      {\n        \"message\": \"The use"
+    "status": "replaced"
   },
   "ch05": {
     "error": "Upload init failed (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n",
